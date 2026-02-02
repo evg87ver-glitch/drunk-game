@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Пьяница online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen">
+        <h1>Пьяница</h1>
+        <button id="start-btn">СТАРТ</button>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <div class="stats">
+            Игрок 1: <span id="count1">16</span> | Игрок 2: <span id="count2">16</span>
+        </div>
+        
+        <div class="table">
+            <div class="deck" id="deck1">Колода 1</div>
+            <div class="slot" id="slot1"></div>
+            <div class="slot" id="slot2"></div>
+            <div class="deck" id="deck2">Колода 2</div>
+        </div>
+
+        <div id="message">Нажми на экран, чтобы ходить</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

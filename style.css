@@ -1,0 +1,89 @@
+body {
+    background: #1a1a1a url("bg.png") no-repeat center center fixed !important;
+    background-size: cover !important;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#start-screen, #game-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Убрали blur, оставили просто полупрозрачный черный фон */
+    background: rgba(0, 0, 0, 0.7); 
+    padding: 30px;
+    border-radius: 15px;
+    /* Добавим тонкую рамку, чтобы отделить игровое поле от стола */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.table {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+.slot, .deck {
+    width: 110px;
+    height: 160px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #222;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.5);
+    border: 1px solid #ccc;
+}
+
+.deck {
+    /* Подключаем твою картинку */
+    background: #2c3e50 url("ago.jpg") no-repeat center center !important;
+    background-size: cover !important; /* Растягивает картинку по размеру карты */
+    
+    /* Текст с количеством карт сделаем белым с обводкой, чтобы его было видно */
+    color: white;
+    text-shadow: 1px 1px 2px black, 0 0 1em black; 
+    font-size: 1.5rem;
+    
+    width: 110px;
+    height: 160px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: 2px solid #fff;
+    transition: transform 0.2s;
+}
+
+/* Эффект при наведении — колода чуть приподнимается */
+.deck:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+.hidden { display: none !important; }
+
+#start-btn {
+    padding: 15px 40px;
+    font-size: 1.5rem;
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
